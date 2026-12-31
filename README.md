@@ -39,3 +39,8 @@
 <hr>
 
 <h2>Steam 订阅</h2>
+
+[Baba Yaga](https://steamcommunity.com/sharedfiles/filedetails/?id=3867082752)
+
+<h2>测试环境</h2>
+游戏版本：42.23.0
